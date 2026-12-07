@@ -1,0 +1,3 @@
+# Dependências opcionais para a etapa FES-006 (STEP/B-Rep -> viga nominal).
+# Instalar em ambiente virtual dedicado, separado do backend da plataforma.
+cadquery>=2.5,<3
